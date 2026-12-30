@@ -7,9 +7,8 @@ buildDotnetModule rec {
   src = ./.;
 
   projectFile = "./BetterFanController.sln";
-  nugetDeps = ./deps.nix;
-  dotnet-sdk = dotnetCorePackages.sdk_9_0;
-  dotnet-runtime = dotnetCorePackages.sdk_9_0;
-  dotnetFlags = [ "" ];
+  nugetDeps = ./deps.json;
+  dotnet-sdk = dotnetCorePackages.sdk_10_0;
+  dotnet-runtime = dotnetCorePackages.runtime_10_0;
   executables = [ "BetterFanController" ];
 }

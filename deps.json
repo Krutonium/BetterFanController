@@ -1,0 +1,152 @@
+[
+  {
+    "pname": "Microsoft.Extensions.Configuration",
+    "version": "3.1.8",
+    "hash": "sha256-SiuYan535mnBFUK9WdxCjCH0NsC/u3fg8TkKbvVxo98="
+  },
+  {
+    "pname": "Microsoft.Extensions.Configuration.Abstractions",
+    "version": "3.1.8",
+    "hash": "sha256-+DRZ2ZXiMP3PhWVFDzoHQyDS46hhU+c+UOCpbVRctBY="
+  },
+  {
+    "pname": "Microsoft.Extensions.Configuration.Binder",
+    "version": "3.1.8",
+    "hash": "sha256-SiRAFZtgBMbhW9ViigbljvaFqRo6/MmY0AMaliaK7pA="
+  },
+  {
+    "pname": "Microsoft.Extensions.Configuration.CommandLine",
+    "version": "3.1.8",
+    "hash": "sha256-/evdJoKp1dJxQ+DGw2525odlgtrqzyv5hPufAUY/f+c="
+  },
+  {
+    "pname": "Microsoft.Extensions.Configuration.EnvironmentVariables",
+    "version": "3.1.8",
+    "hash": "sha256-4+LQ7bLmNvMZkvdPKJJtclWsZjgzxrG0KSSZ65qR5Mk="
+  },
+  {
+    "pname": "Microsoft.Extensions.Configuration.FileExtensions",
+    "version": "3.1.8",
+    "hash": "sha256-K+lluJoFFwYzH1xRYV/mopijtsgsLib+4Wxn0awnwNc="
+  },
+  {
+    "pname": "Microsoft.Extensions.Configuration.Json",
+    "version": "3.1.8",
+    "hash": "sha256-HEl81I4lJhHvQQ1d+mpGfQIMsZXhQxUCQj5r1GQXkGM="
+  },
+  {
+    "pname": "Microsoft.Extensions.Configuration.UserSecrets",
+    "version": "3.1.8",
+    "hash": "sha256-ufDMuBXhLeEXW6xb2mvYIqCZaAmLh4MOKKjZvc19XRo="
+  },
+  {
+    "pname": "Microsoft.Extensions.DependencyInjection",
+    "version": "3.1.8",
+    "hash": "sha256-XUL3aih4RElh7uD9nIiZys/dOXIIU9tZKX0/+v/zadQ="
+  },
+  {
+    "pname": "Microsoft.Extensions.DependencyInjection.Abstractions",
+    "version": "3.1.8",
+    "hash": "sha256-XHjCuH59vWOxq78xc+oe0GQCE+ws9znx2npUdbuHcO4="
+  },
+  {
+    "pname": "Microsoft.Extensions.FileProviders.Abstractions",
+    "version": "3.1.8",
+    "hash": "sha256-QSy04miZvRwiMLjIywV+9Mx3A9xalKFCb/Jf7zQdJ3w="
+  },
+  {
+    "pname": "Microsoft.Extensions.FileProviders.Physical",
+    "version": "3.1.8",
+    "hash": "sha256-38TLiMCLvI+55TqdT61L2sts6H04YmbflGx6Dwz7o6E="
+  },
+  {
+    "pname": "Microsoft.Extensions.FileSystemGlobbing",
+    "version": "3.1.8",
+    "hash": "sha256-HuFFrTBs1BdOPDBRAiPd9fxdJSmLt93f9wprvTbIVOw="
+  },
+  {
+    "pname": "Microsoft.Extensions.Hosting",
+    "version": "3.1.8",
+    "hash": "sha256-yGrHWjjHbsjF7JRHLG8sbHPXlenAYcAMLSXqh2wIkFc="
+  },
+  {
+    "pname": "Microsoft.Extensions.Hosting.Abstractions",
+    "version": "3.1.8",
+    "hash": "sha256-AEtn9Thg3mpgo4QjpoAHeULrWOYQeJmJN+2lImxOhtE="
+  },
+  {
+    "pname": "Microsoft.Extensions.Hosting.Systemd",
+    "version": "3.1.8",
+    "hash": "sha256-0xP6CQuCx9FSNvwB4YEr3+NomLQ+iPP26UaiAb/+B8E="
+  },
+  {
+    "pname": "Microsoft.Extensions.Logging",
+    "version": "3.1.8",
+    "hash": "sha256-Z63BsCl6esiAO34Cn0o7+OziZW59iLqHDqoEr1mavOs="
+  },
+  {
+    "pname": "Microsoft.Extensions.Logging.Abstractions",
+    "version": "3.1.8",
+    "hash": "sha256-kIjqRfkRPUmWU5uNpqJ9tMJuk6BtYO0zCKruHpK/CEc="
+  },
+  {
+    "pname": "Microsoft.Extensions.Logging.Configuration",
+    "version": "3.1.8",
+    "hash": "sha256-jVG6ZfaVpW8SK+HWP1fTgHsT35y1L5DasHyKspjq+r4="
+  },
+  {
+    "pname": "Microsoft.Extensions.Logging.Console",
+    "version": "3.1.8",
+    "hash": "sha256-T5LbAt3e6YewPWiFZfcjYcxCnyc1M7MoWrYAg2S0Pvg="
+  },
+  {
+    "pname": "Microsoft.Extensions.Logging.Debug",
+    "version": "3.1.8",
+    "hash": "sha256-Q3FvgX2LvyRYkKsyUhGJviGpi8+iS0/WaiMkCL+/RQA="
+  },
+  {
+    "pname": "Microsoft.Extensions.Logging.EventLog",
+    "version": "3.1.8",
+    "hash": "sha256-uF79Q6p+wOBVUqPBFqDsgn9CbTvwGQkSQcCS1whNEco="
+  },
+  {
+    "pname": "Microsoft.Extensions.Logging.EventSource",
+    "version": "3.1.8",
+    "hash": "sha256-orQS5ZdD+iUYVSSLzabDfqbc12y2lAeLnCHKN17vjYI="
+  },
+  {
+    "pname": "Microsoft.Extensions.Options",
+    "version": "3.1.8",
+    "hash": "sha256-re5NrSJFv7oDGmEpvItcFta0ln3I8JVPcysf11vVeQI="
+  },
+  {
+    "pname": "Microsoft.Extensions.Options.ConfigurationExtensions",
+    "version": "3.1.8",
+    "hash": "sha256-Qb3jdvCUGYNHFabnUAl2kDQkGB3yoOaBbw3J1j1VRh0="
+  },
+  {
+    "pname": "Microsoft.Extensions.Primitives",
+    "version": "3.1.8",
+    "hash": "sha256-9EFHUwoERIGyA4ba45j9Kn7G1F658du4GXvGlMeEiNw="
+  },
+  {
+    "pname": "Microsoft.NETCore.Platforms",
+    "version": "3.1.0",
+    "hash": "sha256-cnygditsEaU86bnYtIthNMymAHqaT/sf9Gjykhzqgb0="
+  },
+  {
+    "pname": "Newtonsoft.Json",
+    "version": "13.0.4",
+    "hash": "sha256-8JCB1FdAW681qXP6DFDWvycu1oPyVoxaYgpJ2pUvZSk="
+  },
+  {
+    "pname": "PCIIdentificationResolver",
+    "version": "2.2020.10.11",
+    "hash": "sha256-o+rd4cytX+vRgAN6Y42Ai7dJdaJOI84MYNaJYn7mTak="
+  },
+  {
+    "pname": "System.Diagnostics.EventLog",
+    "version": "4.7.0",
+    "hash": "sha256-J9lDMYQxpX9gEAEYKML+PyLh7rgMDZIgxA2yi/Ti+IY="
+  }
+]
